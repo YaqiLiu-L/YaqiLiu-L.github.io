@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yaqi Liu — Personal Website</title>
-<meta name="description" content="Yaqi Liu — Ph.D. Candidate in Health Policy, McMaster University. Research, Teaching, CV, Contact.">
+<meta name="description" content="Yaqi Liu — Ph.D. Candidate in Health Policy (Health Economics), McMaster University. Research, Experience, Teaching, CV, Contact.">
 
 <!-- ============================================================
      Fonts: Fraunces (serif, headings) + Source Sans 3 (sans, body)
@@ -267,6 +267,45 @@ a:hover { border-bottom-color: currentColor; }
   font-size: .85rem;
 }
 
+/* ---------- Experience (new) ---------- */
+.exp {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1.25rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.exp:last-child { border-bottom: none; }
+
+.exp-date {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: .95rem;
+  padding-top: .15rem;
+}
+
+.exp-role {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.08rem;
+  margin: 0 0 .15rem;
+  color: var(--ink);
+}
+
+.exp-org {
+  font-size: .9rem;
+  color: var(--ink-soft);
+  margin: 0 0 .6rem;
+}
+
+.exp-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: .93rem;
+  color: var(--ink-soft);
+}
+.exp-list li { margin-bottom: .35rem; }
+
 /* ---------- Teaching ---------- */
 .teach-grid {
   display: grid;
@@ -364,6 +403,7 @@ a.contact-item { color: var(--navy-500); }
   .content { padding: 3rem 1.5rem; }
   .section-title { font-size: 1.6rem; }
   .pub { grid-template-columns: 1fr; gap: .3rem; }
+  .exp { grid-template-columns: 1fr; gap: .3rem; }
 }
 
 /* 键盘可访问性 */
@@ -386,16 +426,17 @@ a:focus-visible, .cv-button:focus-visible {
 
       <!-- Placeholder avatar with initials. Once you have a photo,
            replace this div with: <img src="photo.jpg" alt="Yaqi Liu" class="avatar-img"> -->
-      <img src="photo.jpg" alt="Yaqi Liu" class="avatar-img">
+      <div class="avatar" aria-hidden="true">YL</div>
 
       <h1 class="site-name">Yaqi Liu</h1>
       <p class="site-tagline">Ph.D. Candidate, Health Policy<br>McMaster University</p>
 
       <nav class="nav" aria-label="Main navigation">
         <a href="#home">Home</a>
-        <a href="#cv">CV</a>
         <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
         <a href="#teaching">Teaching</a>
+        <a href="#cv">CV</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -411,7 +452,7 @@ a:focus-visible, .cv-button:focus-visible {
         </a>
       </div>
 
-      <p class="footer-note">Last updated: August 2026</p>
+      <p class="footer-note">Last updated: November 2026</p>
     </div>
   </aside>
 
@@ -424,25 +465,19 @@ a:focus-visible, .cv-button:focus-visible {
     <section id="home" class="section section-home">
       <h2 class="section-title">Hi, I'm Yaqi Liu</h2>
       <p class="lead">
-        I am a <strong>Ph.D. Candidate at McMaster University</strong>, specializing in
-        <strong>health economics and health policy</strong>. My research focuses on the
-        <strong>health workforce, healthcare utilization, and immigrant health</strong>,
-        using population-based administrative data.
+        I am a <strong>Ph.D. Candidate in Health Policy (Health Economics stream) at McMaster University</strong>.
+        My research focuses on <strong>immigrant health, health services utilization, and the health workforce</strong>,
+        using population-based administrative data. My dissertation, <em>Health Service Use and Immigrant Health in Canada</em>,
+        links Statistics Canada tax and immigration records to national hospital and emergency care data.
       </p>
       <div class="tag-row">
+        <span class="tag">Immigrant Health</span>
+        <span class="tag">Health Services Utilization</span>
+        <span class="tag">Health Workforce</span>
+        <span class="tag">Immigration Policy</span>
         <span class="tag">Health Economics</span>
-        <span class="tag">Health Policy</span>
         <span class="tag">Applied Econometrics</span>
       </div>
-    </section>
-
-    <!-- ---------- CV ---------- -->
-    <section id="cv" class="section">
-      <h2 class="section-title">CV</h2>
-      <p class="section-intro">
-        Full CV available as a PDF below.
-      </p>
-      <a class="cv-button" href="cv.pdf" target="_blank" rel="noopener">Download CV (PDF) ↓</a>
     </section>
 
     <!-- ---------- RESEARCH ---------- -->
@@ -455,8 +490,9 @@ a:focus-visible, .cv-button:focus-visible {
         <div class="pub-year">2026</div>
         <div class="pub-body">
           <h4 class="pub-title">Ontario's Oral Health Workforce: A Comparison of Internationally Educated Dentists and Dental Hygienists</h4>
-          <p class="pub-meta">with A. Sweetman · <em>Healthcare Management Forum</em> (in press)</p>
+          <p class="pub-meta">with A. Sweetman · <em>Healthcare Management Forum</em>, 39(1 Suppl) · Published online November 2026</p>
           <div class="pub-links">
+            <a href="https://journals.sagepub.com/doi/10.1177/08404704261470341" target="_blank" rel="noopener">Read article (free access)</a>
             <a href="https://doi.org/10.1177/08404704261470341" target="_blank" rel="noopener">DOI</a>
           </div>
         </div>
@@ -465,24 +501,90 @@ a:focus-visible, .cv-button:focus-visible {
       <article class="pub">
         <div class="pub-year">2026</div>
         <div class="pub-body">
-          <h4 class="pub-title">Is There a Plastic Surgeon on Call? A Population-based Cross-Sectional Study on Plastic Surgery Call Coverage in Ontario</h4>
-          <p class="pub-meta">with M. Madumere, K. Yuen, I. Churchill, F. Akter, A. Thoma, A. Sweetman, H. Retrouvey · <em>Plastic Surgery</em> (in press)</p>
+          <h4 class="pub-title">Is There a Plastic Surgeon on Call? A Population-Based Cross-Sectional Study on Plastic Surgery Call Coverage in Ontario</h4>
+          <p class="pub-meta">with M. Madumere, K. Yuen, I. Churchill, F. Akter, A. Thoma, A. Sweetman, H. Retrouvey · <em>Plastic Surgery</em> (online ahead of print)</p>
           <div class="pub-links">
             <a href="https://doi.org/10.1177/22925503261479690" target="_blank" rel="noopener">DOI</a>
           </div>
         </div>
       </article>
 
-      <h3 class="subheading">Work in Progress</h3>
+      <h3 class="subheading">Work in Progress (Dissertation Chapters)</h3>
 
       <article class="pub">
         <div class="pub-year"></div>
         <div class="pub-body">
-          <h4 class="pub-title">Resource Intensity of Health Care Use Among Immigrants and the Canadian-Born</h4>
-          <p class="pub-meta">with Arthur Sweetman</p>
+          <h4 class="pub-title">Beyond Hospitalization Rates: Hospital Resource Use by Immigrant Admission Class in Canada</h4>
+          <p class="pub-meta">with Arthur Sweetman · Dissertation Chapter 1 · analysis underway</p>
         </div>
       </article>
 
+      <article class="pub">
+        <div class="pub-year"></div>
+        <div class="pub-body">
+          <h4 class="pub-title">From Temporary to Permanent: The Effect of Permanent Residence on Hospital and Emergency Department Use in Canada</h4>
+          <p class="pub-meta">with Arthur Sweetman · Dissertation Chapter 2 · data checks underway</p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ---------- EXPERIENCE ---------- -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+
+      <h3 class="subheading">Industry</h3>
+
+      <article class="exp">
+        <div class="exp-date">Oct. 2026</div>
+        <div class="exp-body">
+          <h4 class="exp-role">Intern, Project Management and Digital Content</h4>
+          <p class="exp-org">Hangzhou Hyone Intelligent Technology Co., Ltd. · Hangzhou, China</p>
+          <ul class="exp-list">
+            <li>Three-week internship at a laboratory-automation company that builds AI-enabled robots and software, located in the Zhejiang University Alumni Enterprise Headquarters Economic Park.</li>
+            <li>Tracked all active and newly approved projects, reporting to the Head of Projects and the Head of Digital Content, and joined status updates with the engineering and supply-chain teams.</li>
+            <li>Attended cost-review and feasibility meetings for two new service-robot projects (a coffee robot and a tea-service robot).</li>
+            <li>Proposed and wrote an AI-assisted video-editing playbook (using Claude Code) for turning raw footage into multi-platform video content.</li>
+          </ul>
+        </div>
+      </article>
+
+      <h3 class="subheading">Research</h3>
+
+      <article class="exp">
+        <div class="exp-date">2025–Present</div>
+        <div class="exp-body">
+          <h4 class="exp-role">Research Assistant</h4>
+          <p class="exp-org">McMaster University · Supervisor: Dr. Arthur Sweetman</p>
+          <ul class="exp-list">
+            <li>Clean and construct analytic files in the Linkable Integrated Social Environment (LISE), linking Statistics Canada tax and immigration records (LAD, IMDB) to CIHI hospital and emergency/ambulatory care data (DAD, NACRS).</li>
+            <li>Produce tables and figures for peer-reviewed publications, the dissertation, and briefings to Immigration, Refugees and Citizenship Canada (IRCC).</li>
+            <li>Cleaned and prepared the Health Professions Database (HPDB) for workforce analysis and produced figures for a report to the Canadian Dental Association (2025).</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="exp">
+        <div class="exp-date">2023</div>
+        <div class="exp-body">
+          <h4 class="exp-role">Research Assistant</h4>
+          <p class="exp-org">McMaster University · Supervisor: Dr. Chris Muris</p>
+          <ul class="exp-list">
+            <li>Assisted in coordinating the 38th Annual Meeting of the Canadian Econometric Study Group (CESG), Hamilton, ON, October 2023.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="exp">
+        <div class="exp-date">2020–2021</div>
+        <div class="exp-body">
+          <h4 class="exp-role">Research Assistant</h4>
+          <p class="exp-org">Shandong University of Finance and Economics</p>
+          <ul class="exp-list">
+            <li>Contributed to an evaluation of poverty alleviation programs in Jilin Province, China, with the Institute of Geographic Sciences and Natural Resources Research, Chinese Academy of Sciences; conducted semi-structured interviews and helped draft the final evaluation report.</li>
+          </ul>
+        </div>
+      </article>
     </section>
 
     <!-- ---------- TEACHING ---------- -->
@@ -493,7 +595,7 @@ a:focus-visible, .cv-button:focus-visible {
       <div class="teach-grid">
         <div class="teach-card">
           <h4 class="teach-course">Health Economics</h4>
-          <p class="teach-meta">McMaster University · 2026 · 3rd-year undergraduate — designed and delivered lectures, assignments, and exams</p>
+          <p class="teach-meta">McMaster University · 2026 · 3rd-year undergraduate (46 students) — designed and delivered lectures, assignments, and exams · Teaching evaluation: 8.9/10</p>
         </div>
       </div>
 
@@ -510,11 +612,44 @@ a:focus-visible, .cv-button:focus-visible {
       </div>
     </section>
 
+    <!-- ---------- CV ---------- -->
+    <section id="cv" class="section">
+      <h2 class="section-title">CV</h2>
+      <p class="section-intro">
+        Full CV available as a PDF below.
+      </p>
+      <a class="cv-button" href="cv.pdf" target="_blank" rel="noopener">Download CV (PDF) ↓</a>
+
+      <div class="cv-summary">
+        <div class="cv-block">
+          <h4>Education</h4>
+          <p><strong>Ph.D., Health Policy (Health Economics Stream)</strong><br>McMaster University · expected 2028</p>
+          <p><strong>M.A., Economics</strong><br>Dalhousie University · 2023</p>
+          <p><strong>B.Sc., Economics</strong><br>Shandong University of Finance and Economics · 2021</p>
+        </div>
+        <div class="cv-block">
+          <h4>Honors &amp; Awards</h4>
+          <p>McMaster Health Policy Graduate Scholarship · 2025–2028</p>
+          <p>McMaster Economics Graduate Scholarship · 2023–2024</p>
+          <p>Dalhousie Graduate International Tuition Fee Bursary · 2023</p>
+          <p>Dalhousie Economics Graduate Scholarship · 2022–2023</p>
+          <p>SDUFE Annual Student Scholarship; Outstanding Graduate Award (2021) · 2018–2021</p>
+        </div>
+        <div class="cv-block">
+          <h4>Service &amp; Skills</h4>
+          <p><strong>Peer review:</strong> Journal of Immigrant &amp; Refugee Studies (ad hoc, 2026)</p>
+          <p><strong>Programming:</strong> Stata, R, Python, LaTeX</p>
+          <p><strong>Languages:</strong> English (professional), Mandarin (native)</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ---------- CONTACT ---------- -->
     <section id="contact" class="section section-contact">
       <h2 class="section-title">Contact</h2>
       <div class="contact-row">
         <a href="mailto:liu2247@mcmaster.ca" class="contact-item">liu2247@mcmaster.ca</a>
+        <a href="https://www.linkedin.com/in/yaqi-l-2a4544284" class="contact-item" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
 
